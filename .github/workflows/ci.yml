@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install Emacs
-        uses: purcell/setup-emacs@34c6ded44899fd1bf74d2889558befd1750e61a7 # master, 2026-09-05
+        uses: purcell/setup-emacs@33a4ea626dc25fe739ed1a25c0635b3b4577362e # master, 2026-09-05
         with:
           version: ${{ matrix.emacs-version }}
 
